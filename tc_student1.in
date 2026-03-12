@@ -1,0 +1,28 @@
+CREATE studentdb 0
+OPEN studentdb 0
+STORE 20001 0 Alice CSE alice@uni
+STORE 20002 0 Bob ECE bob@uni
+STORE 20003 0 Carol ME carol@uni
+SEARCH 20001 0 Alice CSE alice@uni
+SEARCH 20002 0 Bob ECE bob@uni
+SEARCH 99999 1
+UPDATE 20002 0 Bobby ECE bobby@uni
+SEARCH 20002 0 Bobby ECE bobby@uni
+DELETE 20003 0
+SEARCH 20003 1
+CLOSE 0
+OPEN studentdb 0
+STORE 20004 0 David CE david@uni
+SEARCH 20004 0 David CE david@uni
+DELETE 20001 0
+SEARCH 20001 1
+UPDATE 20004 0 Dave CE dave@uni
+SEARCH 20004 0 Dave CE dave@uni
+DELETE 20005 1
+SEARCH 88888 1
+CLOSE 0
+OPEN studentdb 0
+SEARCH 20002 0 Bobby ECE bobby@uni
+SEARCH 20004 0 Dave CE dave@uni
+SEARCH 20003 1
+CLOSE 0
