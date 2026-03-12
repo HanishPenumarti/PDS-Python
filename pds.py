@@ -118,7 +118,7 @@ def update_db(key: int, new_data: bytes):
 
             return SUCCESS
 
-    return REC_NOT_FOUND
+    return FAILURE
 
 
 def delete_db(key: int):
@@ -146,7 +146,7 @@ def undelete_db(key: int):
             rec.is_deleted = NOT_DELETED
             return SUCCESS
 
-    return REC_NOT_FOUND
+    return FAILURE
 
 
 def close_db():

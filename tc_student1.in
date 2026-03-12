@@ -1,28 +1,27 @@
-CREATE studentdb 0
-OPEN studentdb 0
-STORE 20001 0 Alice CSE alice@uni
-STORE 20002 0 Bob ECE bob@uni
-STORE 20003 0 Carol ME carol@uni
-SEARCH 20001 0 Alice CSE alice@uni
-SEARCH 20002 0 Bob ECE bob@uni
-SEARCH 99999 1
-UPDATE 20002 0 Bobby ECE bobby@uni
-SEARCH 20002 0 Bobby ECE bobby@uni
-DELETE 20003 0
-SEARCH 20003 1
+CREATE studentrepo 0
+OPEN studentrepo 0
+STORE 9001 0 Rahul CSE rahul@uni
+STORE 9002 0 Meera ECE meera@uni
+STORE 9003 0 Arjun ME arjun@uni
+SEARCH 9002 0 Meera ECE meera@uni
+DELETE 9003 0
+SEARCH 9003 1
+UPDATE 9002 0 MeeraUpdated ECE meera_updated@uni
+SEARCH 9002 0 MeeraUpdated ECE meera_updated@uni
+STORE 9004 0 Kavya CIVIL kavya@uni
 CLOSE 0
-OPEN studentdb 0
-STORE 20004 0 David CE david@uni
-SEARCH 20004 0 David CE david@uni
-DELETE 20001 0
-SEARCH 20001 1
-UPDATE 20004 0 Dave CE dave@uni
-SEARCH 20004 0 Dave CE dave@uni
-DELETE 20005 1
-SEARCH 88888 1
+OPEN studentrepo 0
+SEARCH 9001 0 Rahul CSE rahul@uni
+SEARCH 9004 0 Kavya CIVIL kavya@uni
+DELETE 9001 0
+SEARCH 9001 1
+UPDATE 9005 -2 Unknown IT unknown@uni
+STORE 9005 0 Vikram IT vikram@uni
+SEARCH 9005 0 Vikram IT vikram@uni
+DELETE 9100 1
 CLOSE 0
-OPEN studentdb 0
-SEARCH 20002 0 Bobby ECE bobby@uni
-SEARCH 20004 0 Dave CE dave@uni
-SEARCH 20003 1
+OPEN studentrepo 0
+SEARCH 9002 0 MeeraUpdated ECE meera_updated@uni
+SEARCH 9003 1
+SEARCH 9005 0 Vikram IT vikram@uni
 CLOSE 0
